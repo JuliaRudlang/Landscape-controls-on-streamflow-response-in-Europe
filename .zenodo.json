@@ -1,0 +1,37 @@
+{
+  "title": "Code and data for: Climatic regions, hydrological regime types and their landscape predictors across Europe",
+  "upload_type": "software",
+  "description": "Python scripts and data for the climatic regionalisation, hydrological regime type clustering, and Random Forest/SHAP analysis of 6952 European catchments from EStreams. The data folder contains the catchment attributes and hydrological signatures (derived from EStreams) and the intermediate results of each step. Daily streamflow time series are not included and are available from EStreams. Accompanies Rudlang et al. (submitted to Hydrology and Earth System Sciences).",
+  "creators": [
+    {
+      "name": "Rudlang, Julia M.",
+      "affiliation": "Delft University of Technology"
+    },
+    {
+      "name": "do Nascimento, Thiago V. M.",
+      "affiliation": "Eawag: Swiss Federal Institute of Aquatic Science and Technology; University of Zurich"
+    },
+    {
+      "name": "Ragno, Elisa",
+      "affiliation": "Delft University of Technology"
+    },
+    {
+      "name": "Fenicia, Fabrizio",
+      "affiliation": "Eawag: Swiss Federal Institute of Aquatic Science and Technology"
+    },
+    {
+      "name": "Hrachowitz, Markus",
+      "affiliation": "Delft University of Technology"
+    }
+  ],
+  "license": "MIT",
+  "keywords": [
+    "hydrology",
+    "large-sample hydrology",
+    "EStreams",
+    "catchment classification",
+    "random forest",
+    "SHAP",
+    "Europe"
+  ]
+}

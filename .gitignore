@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.spyproject/
+.ipynb_checkpoints/
+# figures and results produced by the scripts are not part of the repository
+*.png
+*.pdf
