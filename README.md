@@ -4,7 +4,7 @@ Code accompanying:
 
 > Rudlang, J. M., do Nascimento, T. V. M., Ragno, E., Fenicia, F., and Hrachowitz, M.: *[final title]*, Hydrology and Earth System Sciences (submitted), 2026.
 
-DOI (code and data): *[Zenodo DOI of this repository – added after the first release]*
+DOI (code and data): 10.5281/zenodo.24504592
 
 The analysis uses 6952 European catchments from the EStreams dataset (Nascimento et al., 2024) and builds on Rudlang et al. (2026). It
 1. groups the catchments into eight climatic regions (k-means on 45 climate attributes and projected coordinates),
@@ -68,7 +68,7 @@ All files are in the `data/` folder. The input data are derived from EStreams (N
 |---|---|---|
 | `climate_attributes.csv` | 45 climate attributes per catchment | 01, 01b |
 | `catchment_coordinates.csv` | Catchment ID and coordinates (`basin_id`, `lon_snap`, `lat_snap`) for the maps | 01, 01b |
-| `hydrological_signatures.csv` | 40 hydrological signatures per catchment | 02 (all regions) |
+| `hydrological_signatures.csv` | Hydrological signatures per catchment (the 40 used are selected in the 02 scripts) | 02 (all regions) |
 | `climate_landscape_attributes.csv` | Climate and landscape attributes per catchment (the 37 landscape attributes are the Random Forest predictors) | 02, 03 (all regions), 04g, 05b |
 | `nonnested_catchments.csv` | Catchments that are not nested in another catchment of the sample | 01b |
 | `streamflow_timeseries.csv` | Daily streamflow (mm d⁻¹). **Not included**, see below. | 02 (all regions), 04b |
