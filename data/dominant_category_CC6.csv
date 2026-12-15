@@ -1,0 +1,6 @@
+climate_region,hrt_group,dominant_category,category_name,confidence
+CC6,0,3,ASW,1.0
+CC6,1,2,SGT,1.0
+CC6,2,2,SGT,1.0
+CC6,3,2,SGT,1.0
+CC6,4,0,VL,0.35499249894435303
